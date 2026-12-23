@@ -4,7 +4,7 @@
 
 Mỗi bài cần khoảng hai giờ, chia hai buổi.
 
-1. **Làm phần khởi động trước khi đọc.** Viết ra giấy hoặc sổ tay, kèm mức tự tin. Đóng AI. Phần này tạo ra chỗ trống để kiến thức mới bám vào, và cho biết mình đang tin điều gì.
+1. **Làm phần khởi động trước khi đọc.** Viết ra giấy hoặc sổ tay, kèm mức tự tin. Đóng AI. Phần này tạo điểm tựa cho kiến thức mới, và cho biết mình đang tin điều gì.
 2. **Đọc bài, dừng ở các con số.** Với mỗi con số, hỏi nó thuộc loại bằng chứng nào trong bảng bên dưới.
 3. **Làm "Việc mang về" trong vòng 48 giờ.** Đây là phần quan trọng nhất của bài. Đọc mà không làm thì chỉ tạo thêm ảo giác hiểu biết.
 4. **Làm ít nhất một bài tập mức Trung bình.** Viết xong mới mở lời giải.
@@ -28,18 +28,18 @@ Giáo trình trộn nhiều loại phát biểu. Cần phân biệt chúng khi �
 |---|---|---|
 | **Mệnh đề** | Đánh số, có chứng minh và test | Giả định có khớp với thực tế không? |
 | **Mô phỏng** | Có tên hàm trong `src/scithink` | Đổi tham số thì kết luận có đổi không? |
-| **Thử nghiệm ngẫu nhiên** | Dẫn nguồn, có chia nhóm | Ai tham gia, công cụ nào, đo sau bao lâu? |
-| **Quan sát, khảo sát** | Dẫn nguồn, không chia nhóm | Biến gây nhiễu nào? |
+| **Thử nghiệm ngẫu nhiên** | Dẫn nguồn, có chia nhóm **ngẫu nhiên** | Ai tham gia, công cụ nào, đo sau bao lâu? |
+| **Quan sát, khảo sát** | Dẫn nguồn, không chia nhóm ngẫu nhiên | Biến gây nhiễu nào? |
 | **Lập luận, khuyến nghị** | Không có nguồn, hoặc ghi rõ là lập luận | Có phản ví dụ không? |
 
-Các bảng quy trình, lịch giữ kỹ năng và lộ trình thuộc loại cuối. Chúng được suy ra từ những loại trên, nhưng chưa được thử nghiệm như một gói.
+Các bảng quy trình, lịch giữ kỹ năng và lộ trình thuộc loại cuối. Chúng được suy ra từ những loại trên, nhưng chưa được thử nghiệm khi gộp lại.
 
 ## Áp dụng giáo trình cho chính nó
 
 Repo này cũng là một nguồn cần được kiểm tra. Ba cách:
 
 1. [Danh mục tài liệu](phu-luc/tai-lieu.md) ghi mức đã đọc của từng nguồn. Những nguồn ở mức "tóm tắt" hoặc "thứ cấp" cần được mở ra trước khi trích dẫn lại.
-2. Mọi con số từ mô phỏng chạy lại được bằng `uv run pytest`.
+2. Các con số mô phỏng chính chạy lại được bằng `uv run pytest`. Một vài con số trong lời giải chưa có test.
 3. Tìm một khẳng định không có bằng chứng tương xứng, rồi mở issue.
 
 ## Chạy code

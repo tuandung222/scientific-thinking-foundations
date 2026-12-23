@@ -20,7 +20,7 @@ for seed in range(30):
 print(f"chọn trước: {np.mean(wrong):.0%}, chọn trong fold: {np.mean(right):.0%}")
 ```
 
-Chọn trước cho khoảng 97%. Chọn trong fold cho quanh mức ngẫu nhiên. Nó thường hơi **dưới** 50%, vì hai lớp có số lượng cố định: fold kiểm tra nhiều mẫu lớp này thì phần huấn luyện lại ít mẫu lớp đó.
+Chọn trước cho khoảng 96 đến 97%. Chọn trong fold cho quanh mức ngẫu nhiên. Nó thường hơi **dưới** 50%, vì hai lớp có số lượng cố định: fold kiểm tra nhiều mẫu lớp này thì phần huấn luyện lại ít mẫu lớp đó.
 
 **Cách phát hiện nhanh nhất mà không cần đọc code:** xáo trộn nhãn rồi chạy lại toàn bộ. Điểm vẫn cao nghĩa là có rò rỉ.
 
@@ -40,7 +40,7 @@ Chọn trước cho khoảng 97%. Chọn trong fold cho quanh mức ngẫu nhiê
 
 **Kiểm tra.** Hệ số hồi quy của số bài theo giờ dùng AI là $+0{,}19$ khi bỏ qua năm học, và $-0{,}04$ khi điều chỉnh. Tương quan riêng phần là $-0{,}06$, $p=0{,}26$. Trong code, số bài không hề phụ thuộc giờ dùng AI.
 
-**Bẫy thứ hai.** Nếu tách riêng từng năm và nhìn năm giá trị $p$, năm thứ nhất có $p\approx0{,}02$ với tương quan **âm**. Đó là một dương tính giả từ năm phép thử, đúng như Mệnh đề C5.1 dự đoán. Kết luận "AI có hại cho sinh viên năm nhất" cũng sai như kết luận ban đầu.
+**Bẫy thứ hai.** Nếu tách riêng từng năm và nhìn năm giá trị $p$, năm thứ nhất có $p\approx0{,}02$ với tương quan **âm**. Đó là một dương tính giả từ năm phép thử, đúng như Mệnh đề C5.1 dự đoán. Kết luận "AI có hại cho nghiên cứu sinh năm nhất" cũng sai như kết luận ban đầu.
 
 **Kết luận đúng mức.** Khảo sát này không cho thấy tác dụng của AI lên số bài. Lời khuyến nghị trong báo cáo không có cơ sở. Đếm số bài có phải là mục tiêu tốt không lại là một câu hỏi khác.
 
@@ -48,11 +48,11 @@ Chọn trước cho khoảng 97%. Chọn trong fold cho quanh mức ngẫu nhiê
 
 **Lỗi.** Phép tính $0{,}2^{10}$ giả định lỗi độc lập. Ngoài ra nó tính "xác suất cả mười cùng sai", trong khi điều cần biết là "xác suất bước này sai **khi** cả mười đã đồng ý".
 
-**Kiểm tra.** Với seed 0, cả mười mô hình đồng ý trên 370 bước, và 42 bước trong đó sai, tức **11%**. Lấy trung bình trên nhiều seed, con số khoảng 8,5%. So với một phần mười triệu, báo cáo sai khoảng sáu bậc độ lớn.
+**Kiểm tra.** Với seed 0, cả mười mô hình đồng ý trên 370 bước, và 42 bước trong đó sai, tức **11%**. Lấy trung bình trên nhiều seed, con số khoảng 9%. So với một phần mười triệu, báo cáo sai khoảng sáu bậc độ lớn.
 
 Dấu hiệu có thể thấy ngay trong dữ liệu mà không cần biết đáp án: nếu các mô hình độc lập, số lần cả mười phiếu giống hệt nhau phải nhỏ hơn nhiều. Tương quan giữa tính đúng sai của hai mô hình ở đây khoảng 0,6.
 
-**Cách sửa.** Lấy ngẫu nhiên vài chục bước được cả mười đồng ý, cho người soát kỹ, rồi dùng Mệnh đề E1.1 để đặt cận trên.
+**Cách sửa.** Lấy ngẫu nhiên vài chục bước được cả mười đồng ý, cho người soát kỹ, rồi dùng `audit_upper_bound` để đặt cận trên. Mệnh đề E1.1 chỉ dùng được khi không thấy lỗi nào, mà ở đây soát vài chục bước nhiều khả năng sẽ gặp lỗi.
 
 ## Hồ sơ 5: danh mục có lỗi
 
@@ -67,4 +67,4 @@ Dấu hiệu có thể thấy ngay trong dữ liệu mà không cần biết đ�
 
 Công cụ `scithink.references` bắt được mục 5 và 6, đồng thời báo thông báo sau xuất bản ở mục 1 và 2 (mục 2 chỉ sửa thông tin nơi công tác của một tác giả). Nó **không** bắt được ba lỗi nặng nhất ở mục 2, 3 và 4. Những lỗi đó chỉ lộ ra khi mở bài gốc.
 
-Cả ba lỗi nội dung đều làm câu chuyện nghe thuận tai hơn. Lỗi trích dẫn không phân bố ngẫu nhiên: chúng nghiêng về phía người viết muốn tin, và phía người đọc ít thắc mắc.
+Trong đoạn văn soạn sẵn này, cả ba lỗi nội dung đều được đặt về phía dễ nghe. Ngoài đời, phân tích của Greenberg ở bài [B3](../b-tu-chu/03-thuyet-phuc.md) cũng thấy trích dẫn nghiêng về phía niềm tin có sẵn.

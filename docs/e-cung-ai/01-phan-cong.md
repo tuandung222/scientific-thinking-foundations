@@ -37,7 +37,7 @@ Bảng này phụ thuộc vào **người**. Viết kiểm định thống kê t
 
 Cột cuối là phần hay bị bỏ. Mỗi việc đã giao phải để lại một **dấu vết kiểm tra**. Không có dấu vết thì coi như chưa kiểm tra.
 
-## Soát bao nhiêu là đủ
+## Số kết quả cần soát
 
 !!! theorem "Mệnh đề E1.1 (quy tắc số ba)"
     Soát $n$ kết quả lấy ngẫu nhiên và không thấy lỗi nào. Cận trên tin cậy 95% cho tỉ lệ lỗi thật là $1-0{,}05^{1/n}$, và con số này nhỏ hơn $3/n$.

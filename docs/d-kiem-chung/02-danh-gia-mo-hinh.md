@@ -6,7 +6,7 @@
     1. Phương pháp mới và baseline thật ra **giống hệt nhau**. Phương pháp mới được thử 20 cấu hình, baseline chạy 1 lần. Xác suất phương pháp mới "thắng" là bao nhiêu?
     2. Dữ liệu 50 mẫu, 5000 đặc trưng, nhãn ngẫu nhiên. Chọn 20 đặc trưng tốt nhất rồi kiểm định chéo. Độ chính xác thu được khoảng bao nhiêu?
 
-## Công tinh chỉnh không cân
+## Ngân sách tinh chỉnh không cân bằng
 
 !!! theorem "Mệnh đề D2.1 (nhiều lượt thử thì dễ thắng)"
     Hai phương pháp có cùng phân phối kết quả (liên tục). Một bên báo cáo kết quả tốt nhất trong $k$ lần chạy độc lập, bên kia tốt nhất trong $m$ lần. Xác suất bên thứ nhất cao hơn là $\dfrac{k}{k+m}$.
@@ -41,7 +41,7 @@ Những dạng hay gặp:
 
 Hàng cuối là vấn đề riêng của thời mô hình ngôn ngữ. Khi chỉ đổi các con số trong đề toán, điểm của mọi mô hình trong nghiên cứu GSM-Symbolic đều giảm ([Mirzadeh và cộng sự, 2024](https://arxiv.org/abs/2410.05229)).
 
-## So sánh tối thiểu đủ tin
+## Yêu cầu tối thiểu của một so sánh đáng tin
 
 1. Cùng dữ liệu, cùng cách chia, cùng ngân sách tinh chỉnh. Ghi rõ ngân sách.
 2. Ít nhất 5 seed cho mỗi bên. Báo cáo từng giá trị, không chỉ trung bình.
@@ -68,7 +68,7 @@ Code đánh giá do AI viết hay đúng cú pháp và sai quy trình. Yêu cầ
 
 - **"Có tập validation nên không rò rỉ."** Tập validation đã dùng 200 lần thì cũng đã bị học.
 - **"Chênh 2 điểm trên 1000 mẫu là rõ."** Sai số chuẩn của một tỉ lệ 80% trên 1000 mẫu đã là 1,3 điểm.
-- **"Kết quả âm tính của baseline là do baseline."** Có thể do người chạy baseline.
+- **"Baseline kém là do bản thân baseline."** Có thể do người chạy baseline.
 
 ## Việc mang về
 

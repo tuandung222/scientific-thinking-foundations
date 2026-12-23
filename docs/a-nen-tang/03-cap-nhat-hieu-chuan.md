@@ -5,7 +5,7 @@
 !!! predict "Làm trước khi đọc (15 phút, không dùng AI)"
     Với mỗi câu, viết xác suất từ 0 đến 100% rằng câu đó đúng. Kiểm tra sau bằng một nguồn đáng tin.
 
-    1. Khoảng cách từ Trái Đất đến Mặt Trăng lớn hơn 30 lần đường kính Trái Đất.
+    1. Khoảng cách trung bình từ Trái Đất đến Mặt Trăng lớn hơn 30 lần đường kính Trái Đất.
     2. Bài báo "Attention Is All You Need" được đưa lên arXiv vào năm 2016.
     3. Thí nghiệm tiếp theo của mình sẽ cho kết quả đúng như mong đợi.
     4. Đoạn code dài gần nhất do AI viết cho mình còn ít nhất một lỗi.
@@ -20,7 +20,7 @@ Công thức cập nhật là Mệnh đề [A2.1](02-tuyen-bo-bang-chung.md): l�
 - Bằng chứng **không độc lập** không được nhân. Ba bài blog cùng chép một nguồn vẫn là một bằng chứng.
 - Tiên nghiệm có trọng lượng. Xem mục tiếp theo.
 
-## Tỉ lệ nền và phần lớn phát hiện
+## Tỉ lệ nền và độ tin của một phát hiện
 
 Giả sử trong một lĩnh vực, chỉ 10% giả thuyết đem ra thử là đúng. Mọi người làm hoàn toàn trung thực, lực thống kê 80%, ngưỡng 5%. Trong những kết quả có $p<0{,}05$, bao nhiêu phần là đúng?
 
@@ -51,9 +51,9 @@ Thấp là tốt. Luôn nói 50% thì được đúng 0,25.
 ??? proof "Chứng minh"
     Kỳ vọng là $q(p-1)^2 + (1-q)p^2 = p^2 - 2pq + q = (p-q)^2 + q(1-q)$. Số hạng thứ hai không phụ thuộc $p$. Số hạng thứ nhất bằng 0 khi và chỉ khi $p=q$.
 
-Hệ quả: không có mẹo nào để đánh lừa thước đo này bằng cách nói quá hay nói bớt. Muốn điểm tốt lên thì phải biết nhiều hơn.
+Hệ quả: với niềm tin đang có, nói quá hay nói bớt đều làm điểm kỳ vọng tệ đi. Muốn điểm tốt lên thì phải biết nhiều hơn, hoặc chỉnh niềm tin cho khớp với tần suất thật.
 
-Hiệu chuẩn rèn được. Trong một giải dự báo địa chính trị kéo dài hai năm, các nhóm được huấn luyện về xác suất, làm việc nhóm và được theo dõi điểm đã cải thiện cả hiệu chuẩn lẫn độ phân giải ([Mellers và cộng sự, 2014](https://doi.org/10.1177/0956797614524255)).
+Hiệu chuẩn rèn được. Trong một giải dự báo địa chính trị kéo dài hai năm, ba can thiệp cải thiện cả hiệu chuẩn lẫn độ phân giải: huấn luyện về xác suất, làm việc theo nhóm, và gom những người dự báo giỏi nhất vào nhóm riêng ([Mellers và cộng sự, 2014](https://doi.org/10.1177/0956797614524255)).
 
 ## Sổ dự đoán
 

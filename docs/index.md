@@ -24,7 +24,7 @@ Giáo trình này không kêu gọi tránh AI, và cũng không giả định r�
 | **B. Tự chủ nhận thức** | |
 | [B1](b-tu-chu/01-ao-giac-hieu-biet.md) Ảo giác hiểu biết | Năm phép thử cho sự hiểu |
 | [B2](b-tu-chu/02-ninh-theo.md) Nịnh theo | Lời đồng ý mất giá, lời phản đối giữ giá |
-| [B3](b-tu-chu/03-thuyet-phuc.md) Thuyết phục và chọn lọc | Mọi câu đều đúng mà kết luận sai 58 lần |
+| [B3](b-tu-chu/03-thuyet-phuc.md) Thuyết phục và chọn lọc | Mọi câu đều đúng mà tỉ lệ cược lệch 58 lần |
 | [B4](b-tu-chu/04-y-lai.md) Ỷ lại và mai một | Ba tầng phụ thuộc; bằng chứng trái chiều |
 | **C. Thiết kế nghiên cứu** | |
 | [C1](c-thiet-ke/01-chon-van-de.md) Chọn vấn đề | Câu hỏi đáng giá hai chiều, có điều kiện dừng |

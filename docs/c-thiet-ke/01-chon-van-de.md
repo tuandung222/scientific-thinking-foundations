@@ -68,7 +68,7 @@ Dòng cuối cùng, **điều kiện dừng**, phải viết trước khi có k�
 
 ## Việc mang về
 
-Chọn một trong ba câu hỏi còn lại sau phần khởi động. Viết đủ khung năm dòng, gồm cả điều kiện dừng. Đưa cho một **người thật** đọc và hỏi: nếu câu trả lời là "không" thì còn thú vị không?
+Chọn một câu hỏi còn lại sau phần khởi động. Viết đủ khung năm dòng, gồm cả điều kiện dừng. Đưa cho một **người thật** đọc và hỏi: nếu câu trả lời là "không" thì còn thú vị không?
 
 ## Bài tập
 

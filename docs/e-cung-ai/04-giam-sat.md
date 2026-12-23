@@ -7,13 +7,13 @@
     2. Viết ra bằng chứng nào sẽ khiến mình đồng ý với quan điểm đó.
     3. Một người chơi cờ yếu có thể kiểm tra một nước đi của đại kiện tướng bằng những cách nào?
 
-## Phản biện cần được đối diện
+## Phản biện đối với vai trò giám sát của người
 
-Lập luận "phải luôn có người kiểm tra" có một lỗ hổng, và giáo trình này đã nêu bằng chứng cho lỗ hổng đó. Trong phân tích tổng hợp ở bài [B4](../b-tu-chu/04-y-lai.md), khi AI giỏi hơn người, thêm người vào làm kết quả **tệ đi** ([Vaccaro và cộng sự, 2024](https://doi.org/10.1038/s41562-024-02024-1)). Người giám sát kém hơn hệ thống sẽ sửa nhầm chỗ đúng thành sai.
+Lập luận "phải luôn có người kiểm tra" có một lỗ hổng, và giáo trình này đã nêu bằng chứng cho lỗ hổng đó. Trong phân tích tổng hợp ở bài [B4](../b-tu-chu/04-y-lai.md), khi AI giỏi hơn người, thêm người vào làm kết quả **tệ đi** ([Vaccaro và cộng sự, 2024](https://doi.org/10.1038/s41562-024-02024-1)). Người giám sát kém hơn hệ thống dễ sửa nhầm chỗ đúng thành sai.
 
 Vậy "có người trong vòng lặp" không phải là câu trả lời. Câu hỏi đúng là: **người làm việc gì trong vòng lặp?**
 
-## Kiểm tra dễ hơn tạo ra, trong một số trường hợp
+## Những trường hợp kiểm tra dễ hơn tạo ra
 
 Không cần giỏi ngang hệ thống để kiểm tra nó, nếu bài toán có một trong các tính chất sau:
 
@@ -35,7 +35,7 @@ Có những phần mà "giỏi hơn" không có nghĩa rõ ràng, nên AI giỏi
 1. **Câu hỏi có đúng là câu cần hỏi không.** Khoảng cách giữa 31,5% đúng kỹ thuật và 6,5% đúng ý định ở bài [E2](02-kiem-chung-dau-ra.md) nằm ở đây. Ý định thuộc về người hỏi.
 2. **Đánh đổi nào chấp nhận được.** Rủi ro cho ai, lợi ích cho ai, sai số bao nhiêu là đủ. Đây là lựa chọn giá trị, cần người chịu trách nhiệm.
 3. **Hiểu biết của con người.** Nếu mục đích của khoa học chỉ là dự đoán thì một hộp đen tốt là đủ. Nếu mục đích gồm cả việc con người **hiểu** thế giới thì phần hiểu không giao đi được, giống như không thể nhờ người khác tập thể dục hộ.
-4. **Đa dạng.** Một cộng đồng mà ai cũng hỏi cùng vài hệ thống sẽ hẹp lại, kể cả khi từng câu trả lời đều tốt (bài [B3](../b-tu-chu/03-thuyet-phuc.md)).
+4. **Đa dạng.** Một cộng đồng mà ai cũng hỏi cùng vài hệ thống có thể hẹp lại, kể cả khi từng câu trả lời đều tốt (bài [B3](../b-tu-chu/03-thuyet-phuc.md)).
 
 Điểm 3 là một quan điểm về giá trị, không phải kết luận khoa học. Có người không đồng ý, và nên thảo luận.
 

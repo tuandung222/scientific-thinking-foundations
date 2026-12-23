@@ -60,7 +60,7 @@ Ngẫu nhiên hóa cắt mọi mũi tên đi **vào** $X$, nên không cần bi�
 
 Khi không can thiệp được, một cách nghĩ có kỷ luật là viết ra **thử nghiệm mục tiêu**: nếu được làm thử nghiệm ngẫu nhiên lý tưởng thì ai tham gia, nhận gì, theo dõi từ lúc nào? Sau đó thiết kế phân tích quan sát sao cho mô phỏng thử nghiệm đó gần nhất ([Hernán và Robins, 2016](https://doi.org/10.1093/aje/kwv254)).
 
-Ngẫu nhiên hóa cũng có thể hỏng sau khi chia nhóm. Trong nghiên cứu METR ở bài [A1](../a-nen-tang/01-hoc-lai-tu-duy.md), lập trình viên chọn không nộp những việc mà họ không muốn làm thiếu AI, nên mẫu bị lệch trước cả lúc chia.
+Ngẫu nhiên hóa không sửa được một mẫu đã lệch từ trước khi chia nhóm. Trong thí nghiệm mới hơn của nhóm METR, nhắc ở bài [A1](../a-nen-tang/01-hoc-lai-tu-duy.md), lập trình viên không nộp những việc mà họ không muốn làm thiếu AI. So sánh giữa hai nhóm vẫn công bằng với những việc được nộp, nhưng kết quả không còn đại diện cho mọi việc của họ.
 
 ## Khi có AI tham gia
 

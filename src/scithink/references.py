@@ -122,6 +122,9 @@ def check(path: str) -> int:
     for _, line in results:
         print(line)
     problems = sum(not ok for ok, _ in results)
+    if not rows:
+        print("Không đọc được mục nào. Công cụ chỉ đọc hàng bảng Markdown có DOI hoặc mã arXiv.")
+        return 1
     print(f"Đã tra {len(results)} mục. Số mục cần xem lại: {problems}")
     return problems
 

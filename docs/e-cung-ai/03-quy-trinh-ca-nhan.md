@@ -11,11 +11,11 @@
 Mỗi việc đáng học đi qua bốn bước. Thứ tự quan trọng hơn thời lượng.
 
 1. **Nghĩ trước.** Viết câu trả lời của mình, dù thô, kèm mức tự tin. Tối thiểu 10 phút hoặc đến khi bí thật sự.
-2. **Hỏi sau.** Đưa AI bài toán mà không đưa câu trả lời của mình (tránh nịnh theo). Hoặc đưa bản làm và yêu cầu tìm lỗi, không yêu cầu sửa.
+2. **Hỏi sau.** Đưa AI bài toán mà không đưa câu trả lời của mình (tránh nịnh theo). Hoặc đưa bản làm và hỏi "có lỗi hay không, nếu có thì ở dòng nào", không yêu cầu sửa.
 3. **Kiểm tra.** Dùng mức 1 đến 4 ở bài [E2](02-kiem-chung-dau-ra.md). Ghi ai đúng: mình, AI, cả hai, hay không ai.
 4. **Viết lại từ trí nhớ.** Đóng cửa sổ AI, viết lại lời giải bằng lời mình. Vấp ở đâu là chưa học được ở đó.
 
-Cơ sở của vòng này: bước 1 dựa trên kết quả về việc buộc suy nghĩ trước khi nhận lời khuyên ([Buçinca và cộng sự, 2021](https://arxiv.org/abs/2102.09692)), bước 4 dựa trên hiệu quả của việc tự nhớ lại so với đọc lại ([Roediger và Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). **Cả vòng bốn bước như một gói thì chưa được thử nghiệm.** Phần cuối bài hướng dẫn tự thử trên chính mình.
+Cơ sở của vòng này: bước 1 dựa trên kết quả về việc buộc suy nghĩ trước khi nhận lời khuyên ([Buçinca và cộng sự, 2021](https://arxiv.org/abs/2102.09692)), bước 4 dựa trên hiệu quả của việc tự nhớ lại so với đọc lại ([Roediger và Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). **Cả vòng bốn bước gộp lại thì chưa được thử nghiệm.** Phần cuối bài hướng dẫn tự thử trên chính mình.
 
 Với việc thuộc ô "giao hẳn" ở bài [E1](01-phan-cong.md), bỏ qua vòng này. Áp dụng cho mọi việc thì sẽ bỏ cuộc sau một tuần.
 
@@ -75,7 +75,7 @@ minutes = [6, -2, 9, 4, -5, 8, 3, 7, -1, 5, 2, 10]
 print(round(paired_permutation(minutes), 3))  # 0.022
 ```
 
-Kỳ vọng thực tế: với 12 cặp, một tác dụng bằng 0,8 độ lệch chuẩn được phát hiện khoảng 71% số lần. Với 8 cặp thì khoảng 48%. Thử nghiệm nhỏ chỉ bắt được tác dụng lớn, và đúng là tác dụng lớn mới đáng để đổi thói quen.
+Kỳ vọng thực tế: với 12 cặp, một tác dụng bằng 0,8 độ lệch chuẩn của hiệu trong cặp được phát hiện khoảng 71% số lần. Với 8 cặp thì khoảng 48%. Thử nghiệm nhỏ chỉ bắt được tác dụng lớn, và đúng là tác dụng lớn mới đáng để đổi thói quen.
 
 Giới hạn cần ghi rõ: không thể làm mù, kết quả chỉ áp dụng cho **mình**, cho **loại việc đó**, với **công cụ hiện tại**.
 

@@ -37,7 +37,7 @@ Quy tắc:
 
 1. Ghi trong ngày. Trí nhớ sửa lại lý do cho khớp với kết quả.
 2. Không xóa. Sai thì gạch và ghi thêm.
-3. Ghi cả thí nghiệm hỏng. Đó là phần không có ở bất cứ bài báo nào.
+3. Ghi cả thí nghiệm hỏng. Đó là phần hiếm khi có trong bài báo.
 
 ## Điều kiện để tái tạo được
 
@@ -48,7 +48,7 @@ Quy tắc:
 - Seed được ghi lại, và kết quả chính được báo cáo trên nhiều seed.
 - Con số trong bài lấy từ tệp kết quả, không gõ tay.
 
-Repo này theo cùng quy tắc: mỗi mệnh đề đánh số có một test, và các con số trong bảng tính được từ `src/scithink`.
+Repo này theo cùng quy tắc: mỗi mệnh đề đánh số có một test, và các con số mô phỏng tính lại được từ `src/scithink`.
 
 **Phép thử cuối cùng:** đưa repo cho một người khác, hoặc cho chính mình trên một máy sạch, chỉ kèm README. Đo thời gian đến con số đầu tiên.
 

@@ -19,7 +19,7 @@ Xem lại danh sách của mình: có bao nhiêu bộ được chọn vì mình 
 
 ## Nhiều giả thuyết cùng lúc
 
-Năm 1890, nhà địa chất T. C. Chamberlin khuyên người nghiên cứu giữ nhiều giả thuyết đang làm việc song song, để không gắn bó tình cảm với một đứa con duy nhất ([in lại năm 1965](https://doi.org/10.1126/science.148.3671.754)). Năm 1964, John Platt gọi phiên bản có kỷ luật của ý này là **suy luận mạnh** ([Platt, 1964](https://doi.org/10.1126/science.146.3642.347)):
+Năm 1890, nhà địa chất T. C. Chamberlin khuyên người nghiên cứu giữ song song nhiều giả thuyết làm việc, để không gắn bó tình cảm với một đứa con duy nhất ([in lại năm 1965](https://doi.org/10.1126/science.148.3671.754)). Năm 1964, John Platt gọi phiên bản có kỷ luật của ý này là **suy luận mạnh** ([Platt, 1964](https://doi.org/10.1126/science.146.3642.347)):
 
 1. Nêu các giả thuyết cạnh tranh.
 2. Thiết kế thí nghiệm mà mỗi kết quả có thể xảy ra sẽ **loại** ít nhất một giả thuyết.
@@ -62,7 +62,7 @@ Công cụ trung tâm của bài là bảng này. Viết **trước khi** chạy
 |---|---|---|---|
 | H1: cơ chế của C có tác dụng | giảm | giảm | baseline không đuổi kịp |
 | H2: chỉ do thêm tham số | **không giảm** | không giảm | baseline không đuổi kịp |
-| H3: do được tinh chỉnh kỹ hơn | giảm ít | không giảm | **baseline đuổi kịp** |
+| H3: do được tinh chỉnh kỹ hơn | không giảm | không giảm | **baseline đuổi kịp** |
 
 Mỗi cột là một thí nghiệm. Cột có mọi ô giống nhau thì bỏ. Cột tách được nhiều giả thuyết nhất với chi phí thấp nhất thì chạy trước.
 
@@ -81,9 +81,9 @@ Feynman kể câu chuyện về một thí nghiệm chuột trong hành lang có
 
 ## Hiểu sai thường gặp
 
-- **"Ablation là đủ để nói về cơ chế."** Bỏ một phần rồi thấy giảm chỉ nói phần đó đang được dùng. Nó không tách H1 với H2 ở bảng trên.
+- **"Ablation là đủ để nói về cơ chế."** Bỏ hẳn một phần mà không bù số tham số, rồi thấy giảm, chỉ nói phần đó đang được dùng. Phép đó không tách H1 với H2. Cột đầu của bảng trên tách được vì giữ nguyên số tham số.
 - **"Thí nghiệm thất bại là lãng phí."** Thí nghiệm loại được một giả thuyết là thí nghiệm thành công. Lãng phí là thí nghiệm không loại được gì.
-- **"Nhiều thí nghiệm thì nhiều bằng chứng."** Mười thí nghiệm có 0 bit cộng lại vẫn là 0 bit.
+- **"Nhiều thí nghiệm thì nhiều bằng chứng."** Mười thí nghiệm độc lập, mỗi cái 0 bit, cộng lại vẫn là 0 bit.
 
 ## Việc mang về
 

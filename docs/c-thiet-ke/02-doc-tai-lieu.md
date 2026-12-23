@@ -17,7 +17,7 @@
 | 2. Bằng chứng | Khoảng 1 giờ | Hình, bảng, thiết lập thí nghiệm | Bảng "tuyên bố, bằng chứng, loại tuyên bố" (bài [A2](../a-nen-tang/02-tuyen-bo-bang-chung.md)) |
 | 3. Tái tạo | 4 giờ trở lên | Toàn bộ, kèm phụ lục | Tự dựng lại lập luận hoặc thí nghiệm chính từ trí nhớ |
 
-Đa số bài chỉ cần lượt 1. Vài bài nền tảng cần lượt 3. Sai lầm phổ biến là đọc mọi bài ở lượng trung bình: quá lâu để định vị, quá nông để hiểu.
+Đa số bài chỉ cần lượt 1. Vài bài nền tảng cần lượt 3. Sai lầm phổ biến là đọc mọi bài ở mức lưng chừng: quá lâu để định vị, quá nông để hiểu.
 
 **Thứ tự đọc khuyên dùng ở lượt 2:** xem bảng kết quả **trước** khi đọc lời tác giả bình luận về bảng đó. Tự viết kết luận của mình rồi so sánh.
 
@@ -37,7 +37,7 @@ Vấn đề này đã đo được:
 - Một phân tích 100 trích dẫn ảo do AI sinh ra tìm thấy trong 53 bài được nhận ở NeurIPS 2025, khoảng 1% số bài, dù mỗi bài có 3 đến 5 người bình duyệt ([Ansari, 2026](https://arxiv.org/abs/2602.05930)).
 - Một nghiên cứu khác dùng định nghĩa và công cụ khác, ước lượng rằng năm 2025 khoảng 1 trong 20 bài ở NeurIPS và USENIX Security có ít nhất hai trích dẫn nhiều khả năng là ảo ([Russinovich và cộng sự, 2026](https://arxiv.org/abs/2607.00738)).
 
-Hai con số cuối chênh nhau vì đếm những thứ khác nhau. Cả hai chưa kể lỗi khó thấy hơn: bài có thật nhưng **không nói điều được gán cho nó**.
+Hai con số cuối chênh nhau vì cách tìm khác nhau. Con số đầu chỉ tính các bài chứa 100 trích dẫn ảo đã được tìm thấy, nên là cận dưới. Con số sau là ước lượng từ việc quét tự động các bài được nhận. Cả hai chưa kể lỗi khó thấy hơn: bài có thật nhưng **không nói điều được gán cho nó**.
 
 Lỗi này có trước AI. Một mô hình thống kê dựa trên cách các lỗi in lặp lại trong danh mục tham khảo ước lượng chỉ khoảng 20% người trích dẫn đã đọc bản gốc ([Simkin và Roychowdhury, 2003](https://arxiv.org/abs/cond-mat/0212043)).
 
@@ -46,7 +46,7 @@ Lỗi này có trước AI. Một mô hình thống kê dựa trên cách các l
 | Tầng | Câu hỏi | Ai làm được |
 |---|---|---|
 | 1. Tồn tại | Mã DOI hoặc arXiv có tồn tại không? | Máy |
-| 2. Đúng bài | Mã đó có dẫn tới đúng tên bài, đúng tác giả không? | Máy |
+| 2. Đúng bài | Mã đó có dẫn tới đúng tên bài, đúng tác giả không? | Máy so tên bài, người đối chiếu tác giả và năm |
 | 3. Đúng nội dung | Bài có nói điều được gán cho nó, với cùng điều kiện và mức mạnh không? | Người, phải mở bài ra |
 
 Tầng 1 và 2 dùng công cụ kèm theo repo:
@@ -55,13 +55,13 @@ Tầng 1 và 2 dùng công cụ kèm theo repo:
 uv run python -m scithink.references docs/phu-luc/tai-lieu.md
 ```
 
-Công cụ đọc các hàng bảng Markdown có DOI hoặc mã arXiv, tra tên đã đăng ký ở Crossref và arXiv, báo mã sai và liệt kê các thông báo sau xuất bản như đính chính hay thông báo quan ngại. Câu trả lời cho dự đoán số 3: một DOI mở được chỉ xác nhận tầng 1.
+Công cụ đọc các hàng bảng Markdown có DOI hoặc mã arXiv, tra tên đã đăng ký ở Crossref và arXiv, báo mã sai và liệt kê các thông báo sau xuất bản như đính chính hay thông báo quan ngại. Công cụ không so tác giả và năm. Câu trả lời cho dự đoán số 3: một DOI mở được chỉ xác nhận tầng 1.
 
 Tầng 3 không có đường tắt. Quy tắc tối thiểu: **mọi bài được trích dẫn để nâng đỡ một tuyên bố chính phải được mở ra, và câu nâng đỡ phải tìm thấy được trong đó.** Ghi số trang hoặc số bảng vào ghi chú.
 
 ## Mức đã đọc
 
-Trong danh mục của repo này, mỗi nguồn được ghi một trong năm mức: **toàn văn**, **một phần**, **tóm tắt**, **thứ cấp** và **chưa mở**. Xem [phụ lục tài liệu](../phu-luc/tai-lieu.md). Nên làm tương tự trong ghi chú riêng. Khi viết bài, không để một tuyên bố chính dựa trên nguồn chỉ mới đọc tóm tắt.
+Trong danh mục của repo này, mỗi nguồn được ghi một trong năm mức: **toàn văn**, **một phần**, **tóm tắt**, **thứ cấp** và **chưa mở**. Xem [phụ lục tài liệu](../phu-luc/tai-lieu.md). Nên làm tương tự trong ghi chú riêng. Khi viết bài, không để một tuyên bố chính dựa trên nguồn chỉ mới đọc tóm tắt. Giáo trình này chưa đạt chuẩn đó ở nhiều chỗ, nên hãy mở bài gốc trước khi trích lại.
 
 ## Bản đồ tài liệu
 
@@ -69,7 +69,7 @@ Sau khoảng mười bài, dựng một bảng mà mỗi hàng là một **tuyê
 
 | Tuyên bố | Ủng hộ | Chống hoặc không thấy | Khác nhau ở đâu | Còn thiếu |
 |---|---|---|---|---|
-| Dùng AI làm chuyên gia mai một kỹ năng | Budzyń 2025 | Pedersen 2026 | Thiết kế, biến đo, dân số | Thử nghiệm ngẫu nhiên |
+| Dùng AI làm chuyên gia mai một kỹ năng | Budzyń 2025 | Pedersen 2026 | Thiết kế, biến đo, đối tượng nghiên cứu | Thử nghiệm ngẫu nhiên |
 
 Bảng theo bài báo cho ra một danh sách tóm tắt. Bảng theo tuyên bố cho ra khoảng trống.
 
@@ -83,11 +83,11 @@ Bảng theo bài báo cho ra một danh sách tóm tắt. Bảng theo tuyên b�
 
 - **"Bài đăng ở nơi uy tín thì khỏi kiểm tra."** Xem các con số ở trên.
 - **"Trích dẫn nhiều là đúng."** Bài [B3](../b-tu-chu/03-thuyet-phuc.md) có ví dụ uy tín được dựng chỉ bằng trích dẫn.
-- **"Bài đã công bố thì cố định."** Ba nguồn quan trọng trong giáo trình này có thông báo sau xuất bản trong vòng hai năm.
+- **"Bài đã công bố thì cố định."** Ba nguồn quan trọng trong giáo trình này có thông báo sau xuất bản trong hai năm 2025 và 2026.
 
 ## Việc mang về
 
-Lấy danh mục tham khảo của bài viết gần nhất. Chạy công cụ kiểm tra. Sau đó chọn ngẫu nhiên năm mục và làm tầng 3 bằng tay. Ghi tỉ lệ lỗi.
+Lấy danh mục tham khảo của bài viết gần nhất. Chép danh mục thành bảng Markdown rồi chạy công cụ kiểm tra. Sau đó chọn ngẫu nhiên năm mục và làm tầng 3 bằng tay. Ghi tỉ lệ lỗi.
 
 ## Bài tập
 

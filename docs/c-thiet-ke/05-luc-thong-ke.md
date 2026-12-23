@@ -22,7 +22,7 @@ Với $\alpha=5\%$, mười bốn phép thử đã đủ để vượt 50%. Tron
 
 *Mô phỏng 40.000 nghiên cứu trên nhiễu, mỗi nhóm 20 người, có thể thêm 10 người. Hàm `flexible_analysis`.*
 
-Ba lựa chọn, mỗi cái nghe đều hợp lý, đẩy tỉ lệ sai từ 5% lên khoảng 31%. [Simmons, Nelson và Simonsohn (2011)](https://doi.org/10.1177/0956797611417632) là bài đã làm cả lĩnh vực tâm lý học nhìn lại điều này.
+Ba lựa chọn, mỗi cái nghe đều hợp lý, đẩy tỉ lệ sai từ 5% lên khoảng 31%. [Simmons, Nelson và Simonsohn (2011)](https://doi.org/10.1177/0956797611417632) đã chỉ ra hiện tượng này trong tâm lý học.
 
 Điểm tinh tế hơn: không cần thử nhiều lần mới mắc lỗi. Chỉ phân tích **một** lần, nhưng nếu dữ liệu khác đi thì đã chọn cách phân tích khác, thì xác suất sai cũng tăng. Đây là ý của [Gelman và Loken (2014)](https://doi.org/10.1511/2014.111.460), và là lý do người trung thực vẫn mắc.
 
@@ -42,7 +42,7 @@ Với 20 người mỗi nhóm, ngưỡng $c$ vào khoảng 0,64 độ lệch chu
 
 | Hiệu ứng thật | Mỗi nhóm | Lực | Thổi phồng trung bình | Sai dấu |
 |---|---|---|---|---|
-| 0,2 | 20 | 10% | 3,8 lần | 4,5% |
+| 0,2 | 20 | 10% | 3,8 lần | 5,3% |
 | 0,5 | 20 | 34% | 1,7 lần | 0,1% |
 | 0,5 | 64 | 80% | 1,1 lần | 0% |
 

@@ -25,6 +25,12 @@ Người trung thực đúng 65%: $0{,}65/0{,}35\approx1{,}86$. Người kém h�
 
 Tỉ số khả dĩ cho "người hỏi sai" là $\frac{f+(1-f)c}{f+(1-f)(1-c)}$, đúng dạng của $\Lambda_+$ với $f$ thay cho $s$. Nó về 1 khi $f\to1$. Ra lệnh "phản biện thật gay gắt" đẩy $f$ lên và phá giá trị của phản đối. Nên hỏi trung tính: "có lỗi hay không".
 
+Với $s$ bất kỳ, tỉ số là
+
+$$\frac{f+(1-f)(1-s)c}{f+(1-f)(1-s)(1-c)}$$
+
+Khi $f>0$, lời phản đối không còn miễn nhiễm với tính nịnh theo: tỉ số về 1 khi $f\to1$ hoặc khi $s\to1$. Ví dụ $c=0{,}8$ và $f=0{,}2$ cho 2,33 ở $s=0$ và 1,86 ở $s=0{,}5$.
+
 ## B3
 
 **Bài 1.** $q/(1-q) = 7/3$. Tỉ số thật: $(7/3)^{2\cdot7-12} = (7/3)^2\approx 5{,}4$. Người đọc nghĩ: $(7/3)^7\approx 377$.
@@ -37,6 +43,6 @@ Tỉ số khả dĩ cho "người hỏi sai" là $\frac{f+(1-f)c}{f+(1-f)(1-c)}$
 
 **Bài 1.** Biểu thức chính quy: tầng 1, nếu có test. Sửa ngữ pháp: tầng 1, nếu đọc lại để bắt chỗ đổi nghĩa. Chọn kiểm định: tầng 2, vì chọn sai thì người không biết thống kê không nhận ra. Chọn đề tài: tầng 3.
 
-**Bài 2.** Lỗi còn lọt: $5\%\times(1-0{,}2\cdot0{,}7)=4{,}3\%$. Soát 40%: $5\%\times(1-0{,}28)=3{,}6\%$. Bắt hết lỗi trong phần soát: $5\%\times(1-0{,}2) = 4{,}0\%$. Tăng tỉ lệ soát lợi hơn. Cả hai đều cho thấy soát 20% gần như không làm giảm lỗi: công dụng chính của nó là **ước lượng** tỉ lệ lỗi.
+**Bài 2.** Lỗi còn lọt: $5\%\times(1-0{,}2\cdot0{,}7)=4{,}3\%$. Soát 40%: $5\%\times(1-0{,}28)=3{,}6\%$. Bắt hết lỗi trong phần soát: $5\%\times(1-0{,}2) = 4{,}0\%$. Tăng tỉ lệ soát lợi hơn. Soát 20% chỉ giảm được 14% số lỗi: công dụng chính của nó là **ước lượng** tỉ lệ lỗi.
 
 **Bài 3.** Khác biệt có thể giải thích: thiết kế (quan sát trước sau, so với tiến cứu), biến đo (u tuyến, so với polyp từ 5 mm), người tham gia, thời gian tiếp xúc với AI, cách bệnh nhân được phân vào ca không dùng AI, và lực thống kê. Nghiên cứu phân xử: chia ngẫu nhiên bác sĩ vào nhóm dùng AI hoặc không trong vài tháng, sau đó tất cả làm ca không AI. Biến đo chính là tỉ lệ phát hiện u tuyến ở giai đoạn cuối. Bệnh nhân được phân ngẫu nhiên. Cỡ mẫu tính theo mức giảm nhỏ nhất đáng lo về lâm sàng, có xét việc ca bệnh cùng bác sĩ tương quan với nhau.

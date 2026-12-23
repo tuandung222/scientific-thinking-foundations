@@ -14,7 +14,7 @@
 
 **Bài 2.** Xem [lời giải hồ sơ](ho-so.md).
 
-**Bài 3.** Mỗi vòng riêng lẻ đúng quy trình, nhưng tập test đã được dùng để **quyết định có làm tiếp hay không**. Sau 15 vòng, con số cuối là giá trị tốt nhất của 15 lần đo. Mức lạc quan tăng theo số vòng và giảm theo cỡ tập test. Mô phỏng 15 biến thể có độ chính xác thật đều bằng 80%: điểm báo cáo cao hơn thật khoảng 4,8 điểm với 200 mẫu test, 2,2 điểm với 1000 mẫu, 1,0 điểm với 5000 mẫu. Cách sửa: dùng tập validation cho 15 vòng, mở tập test một lần.
+**Bài 3.** Mỗi vòng riêng lẻ đúng quy trình, nhưng tập test đã được dùng để **quyết định có làm tiếp hay không**. Sau 15 vòng, con số cuối là giá trị tốt nhất của 15 lần đo. Mức lạc quan tăng theo số vòng và giảm theo cỡ tập test. Mô phỏng 15 biến thể có độ chính xác thật đều bằng 80% và sai số độc lập với nhau: điểm báo cáo cao hơn thật khoảng 4,8 điểm với 200 mẫu test, 2,2 điểm với 1000 mẫu, 1,0 điểm với 5000 mẫu. Thực tế các biến thể thường sai cùng chỗ, nên mức lạc quan nhỏ hơn. Cách sửa: dùng tập validation cho 15 vòng, mở tập test một lần.
 
 ## D3
 
@@ -30,4 +30,4 @@
 
 **Bài 2.** Khi so hai danh sách, chú ý loại vấn đề. AI hay mạnh ở việc liệt kê đầy đủ các mục chuẩn (thiếu ablation, thiếu seed). Người làm trong lĩnh vực hay thấy được vấn đề về **ý nghĩa** (baseline này không ai còn dùng, bộ dữ liệu này có lỗi đã biết). Đây là một nhận định cần tự kiểm tra trên bảng của mình, không phải kết luận đã được chứng minh.
 
-**Bài 3.** Tính tỉ lệ thay đổi theo hướng mạnh hơn trên tổng số thay đổi về nghĩa. Nếu việc viết lại là trung tính, tỉ lệ này phải gần 50%. Với 10 thay đổi trở lên đã có thể thấy một độ lệch lớn.
+**Bài 3.** Chỉ lấy những thay đổi làm khẳng định mạnh lên hoặc yếu đi, rồi tính tỉ lệ mạnh lên. Nếu việc viết lại là trung tính, tỉ lệ này phải gần 50%. Với 10 thay đổi, phải có từ 9 cái cùng hướng mới khó giải thích bằng ngẫu nhiên.

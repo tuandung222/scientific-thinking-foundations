@@ -45,11 +45,11 @@ Không thấy hiệu ứng có thể vì ba lý do rất khác nhau:
 
 Chỉ hàng thứ ba là một kết quả âm tính có giá trị, và nó đáng được viết ra. Muốn tới được đó cần định trước **mức đáng quan tâm** và đủ mẫu ([Lakens, 2022](https://doi.org/10.1525/collabra.33267)).
 
-## Khám nghiệm trước khi chết
+## Phân tích thất bại trước khi bắt đầu
 
-Một bài tập làm trước khi bắt đầu đề tài: tưởng tượng một năm sau, đề tài đã thất bại hoàn toàn. Mỗi người viết riêng, trong 10 phút, lý do nó thất bại. Sau đó gộp lại và hỏi: lý do nào kiểm tra được **trong tuần này**?
+Một bài tập làm trước khi bắt đầu đề tài (tiếng Anh gọi là *pre-mortem*): tưởng tượng một năm sau, đề tài đã thất bại hoàn toàn. Mỗi người viết riêng, trong 10 phút, lý do nó thất bại. Sau đó gộp lại và hỏi: lý do nào kiểm tra được **trong tuần này**?
 
-Bài tập này hữu ích vì việc nói ra điểm yếu trở thành nhiệm vụ, không còn là sự thiếu trung thành.
+Bài tập này hữu ích vì việc nói ra điểm yếu trở thành nhiệm vụ, không còn bị coi là thiếu ủng hộ đề tài.
 
 ## Khi có AI tham gia
 

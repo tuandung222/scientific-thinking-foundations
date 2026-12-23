@@ -16,7 +16,7 @@ Nghiên cứu khoa học gần như toàn bộ là kiến thức giải thích.
 
 Một bằng chứng cùng hướng đến từ nghiên cứu về trí nhớ. Đọc lại nhiều lần làm người học **tự tin hơn** về khả năng nhớ, nhưng sau hai ngày và sau một tuần, nhóm tự kiểm tra nhớ tốt hơn hẳn nhóm đọc lại ([Roediger và Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). Sự trôi chảy lúc đọc là tín hiệu sai.
 
-## AI làm ảo giác này mạnh thêm bằng cách nào
+## Cơ chế AI làm tăng ảo giác hiểu biết
 
 [Messeri và Crockett (2024)](https://doi.org/10.1038/s41586-024-07146-0) lập luận rằng các giải pháp AI trong khoa học có thể khai thác những giới hạn nhận thức của con người: người dùng tin rằng mình hiểu nhiều hơn thực tế, trong khi cộng đồng dần dồn về những câu hỏi và phương pháp hợp với AI. Đây là một bài lập luận lý thuyết, không phải thí nghiệm. Ba cơ chế đáng tự quan sát:
 
@@ -24,7 +24,7 @@ Một bằng chứng cùng hướng đến từ nghiên cứu về trí nhớ. �
 2. **Văn bản mượt.** Mọi bước nối nhau êm nên không có chỗ vấp để nhận ra mình chưa hiểu.
 3. **Độ rộng giả.** Đọc mười bản tóm tắt cho cảm giác nắm cả lĩnh vực, trong khi chưa chạm vào một phép đo nào.
 
-Ở tầm cộng đồng, một phân tích trên 41,3 triệu bài báo thấy nhà khoa học dùng công cụ AI công bố nhiều hơn khoảng 3 lần và được trích dẫn nhiều hơn khoảng 4,8 lần, còn phạm vi chủ đề của cả tập thể co lại khoảng 4,6% ([Hao và cộng sự, 2026](https://doi.org/10.1038/s41586-025-09922-y)). Đây là dữ liệu quan sát. Người giỏi và nhiều nguồn lực có thể vừa dùng AI vừa công bố nhiều, nên hai con số đầu không đo tác dụng của AI.
+Ở tầm cộng đồng, một phân tích trên 41,3 triệu bài báo thấy nhà khoa học dùng công cụ AI công bố gấp khoảng 3 lần và được trích dẫn gấp khoảng 4,8 lần, còn phạm vi chủ đề của cả tập thể co lại khoảng 4,6% ([Hao và cộng sự, 2026](https://doi.org/10.1038/s41586-025-09922-y)). Đây là dữ liệu quan sát. Người giỏi và nhiều nguồn lực có thể vừa dùng AI vừa công bố nhiều, nên hai con số đầu không đo tác dụng của AI.
 
 ## Năm phép thử cho sự hiểu
 
@@ -40,7 +40,7 @@ Từ dễ đến khó. Mỗi phép thử làm khi **đã đóng tài liệu và 
 
 Tự tạo ra nội dung cũng giúp nhớ tốt hơn đọc nội dung có sẵn. Hiện tượng này có tên là hiệu ứng tự tạo ([Slamecka và Graf, 1978](https://doi.org/10.1037/0278-7393.4.6.592)). Trong bài tổng quan về mười kỹ thuật học, tự kiểm tra và học rải theo thời gian được xếp hạng hữu ích cao ([Dunlosky và cộng sự, 2013](https://doi.org/10.1177/1529100612453266)).
 
-## Dùng AI để lộ chỗ chưa hiểu
+## Cách dùng AI để tìm chỗ chưa hiểu
 
 Đổi vai: người giải thích, AI đặt câu hỏi.
 
@@ -59,7 +59,7 @@ Cách này giữ phần khó (tạo ra lời giải thích) ở phía người h
 
 - **"Hỏi AI đến khi hết thắc mắc là đã hiểu."** Hết thắc mắc là cảm giác. Đóng máy và làm phép thử tái tạo.
 - **"Ghi chú đầy đủ là hiểu."** Ghi chú do AI viết là hiểu biết đang nằm ngoài đầu mình.
-- **"Không hiểu là do kém."** [Schwartz (2008)](https://doi.org/10.1242/jcs.033340) cho rằng cảm giác ngu ngơ là trạng thái bình thường của người làm nghiên cứu, vì họ đang đứng ở chỗ chưa ai biết. Lấp cảm giác đó bằng câu trả lời tức thì sẽ mất cơ hội nhận ra câu hỏi thật.
+- **"Không hiểu là do kém."** [Schwartz (2008)](https://doi.org/10.1242/jcs.033340) cho rằng cảm giác thấy mình dốt là trạng thái bình thường của người làm nghiên cứu, vì họ đang đứng ở chỗ chưa ai biết. Lấp cảm giác đó bằng câu trả lời tức thì sẽ mất cơ hội nhận ra câu hỏi thật.
 
 ## Việc mang về
 

@@ -15,12 +15,12 @@
 !!! note "Một ví dụ về cách khoa học tự sửa"
     Theo bản ghi Crossref tra ngày 24/12/2026, bài của Costello từng có một thông báo quan ngại của ban biên tập, sau đó thông báo này được **rút lại** (tháng 6/2026), rồi bài có một bản đính chính (tháng 10/2026). Repo này chưa đọc được nội dung bản đính chính vì trang của tạp chí chặn truy cập tự động. Người muốn dùng con số 20% nên đọc bản đính chính trước. Công cụ ở bài [C2](../c-thiet-ke/02-doc-tai-lieu.md) giúp phát hiện các thông báo như vậy.
 
-## Chọn lọc: sai mà không câu nào sai
+## Chọn lọc bằng chứng
 
 Xét $n$ bằng chứng độc lập về giả thuyết $H$. Mỗi bằng chứng ủng hộ $H$ với xác suất $q>1/2$ nếu $H$ đúng, và $1-q$ nếu $H$ sai. Có $k$ cái ủng hộ.
 
 !!! theorem "Mệnh đề B3.1 (cái giá của bằng chứng bị giấu)"
-    Tỉ số khả dĩ khi biết đủ $n$ bằng chứng là $\left(\frac{q}{1-q}\right)^{2k-n}$. Người đọc chỉ thấy $k$ bằng chứng ủng hộ và tưởng đó là tất cả sẽ tính ra $\left(\frac{q}{1-q}\right)^{k}$. Mức thổi phồng là $\left(\frac{q}{1-q}\right)^{n-k}$, chỉ phụ thuộc vào số bằng chứng bị giấu.
+    Tỉ số khả dĩ khi biết đủ $n$ bằng chứng là $\left(\frac{q}{1-q}\right)^{2k-n}$. Người đọc chỉ thấy $k$ bằng chứng ủng hộ và tưởng đó là tất cả sẽ tính ra $\left(\frac{q}{1-q}\right)^{k}$. Mức thổi phồng là $\left(\frac{q}{1-q}\right)^{n-k}$, với $q$ cho trước chỉ phụ thuộc vào số bằng chứng bị giấu.
 
 ??? proof "Chứng minh"
     Mỗi bằng chứng ủng hộ góp thừa số $q/(1-q)$, mỗi bằng chứng chống góp $(1-q)/q$. Tích của $k$ cái ủng hộ và $n-k$ cái chống là $\left(\frac{q}{1-q}\right)^{k-(n-k)}$. Chia tỉ số người đọc tính cho tỉ số thật được $\left(\frac{q}{1-q}\right)^{k-(2k-n)} = \left(\frac{q}{1-q}\right)^{n-k}$.
@@ -45,7 +45,7 @@ Hiện tượng này có sẵn trong khoa học trước khi có AI. Phân tích
 2. Đọc, đánh dấu từng dữ kiện mang trọng lượng. Thường chỉ có hai hoặc ba.
 3. Với mỗi dữ kiện: nguồn gốc là gì, và nếu dữ kiện này sai thì kết luận còn đứng không?
 4. Tìm chủ động phía đối diện: bài phản bác, kết quả âm tính, lần tái lập thất bại.
-5. Viết mức tin mới. Nếu thay đổi hơn 20 điểm phần trăm, chỉ ra chính xác dữ kiện nào gây ra. Không chỉ ra được thì mức thay đổi đó đến từ giọng văn.
+5. Viết mức tin mới. Nếu thay đổi hơn 20 điểm phần trăm, chỉ ra chính xác dữ kiện nào gây ra. Không chỉ ra được thì nhiều khả năng mức thay đổi đó đến từ giọng văn.
 
 ## Khi có AI tham gia
 

@@ -24,7 +24,7 @@ Mỗi câu có ít nhất hai đáp án, và mỗi đáp án dẫn tới hành �
 
 ## C3
 
-**Bài 1.** Quy luật 2 (tổng chẵn) và quy luật 3 (nhỏ hơn 100) gần như không thể tìm ra nếu chỉ thử các bộ tăng dần nhỏ. Bộ thử có ích nhất là bộ khác hẳn ví dụ ban đầu: số âm, số lẻ, số rất lớn, thứ tự đảo.
+**Bài 1.** Quy luật 2 (tổng chẵn) dễ bị bỏ lỡ nếu chỉ thử các bộ toàn số chẵn như ví dụ, vì tổng của chúng luôn chẵn. Quy luật 3 (nhỏ hơn 100) không thể tìm ra nếu chỉ thử số nhỏ. Bộ thử có ích nhất là bộ khác hẳn ví dụ ban đầu: số âm, số lẻ, số rất lớn, thứ tự đảo. Khi so số lượt, đếm riêng những lượt nhận câu trả lời "không đúng": đó thường là những lượt loại được giả thuyết đang giữ.
 
 **Bài 2.** Ví dụ: (1) dấu chữ hoặc nhãn máy chụp ở góc ảnh: che góc ảnh rồi đo lại; (2) bệnh viện nguồn khác nhau giữa hai lớp: chia tập test theo bệnh viện chưa thấy; (3) tư thế chụp khác nhau giữa bệnh nhân nặng và nhẹ: so trong nhóm cùng tư thế. Đối chứng âm chung: chỉ đưa phần nền của ảnh cho mô hình, điểm phải về mức ngẫu nhiên.
 

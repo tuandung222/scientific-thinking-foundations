@@ -12,7 +12,7 @@
 
 **Bài 1.** (a) Nhân quả: "làm" ngụ ý can thiệp vào số lớp. (b) Mô tả. (c) Khái quát, với chữ "luôn" nên chỉ cần một phản ví dụ.
 
-**Bài 2.** "100% qua" cho biết $\beta$ có vẻ cao, còn sức nặng nằm ở $\alpha = P(\text{qua} \mid \text{code sai})$. Đo $\alpha$ bằng cách tạo nhiều phiên bản code có lỗi cài sẵn (đổi dấu, lệch một chỉ số, bỏ một điều kiện), chạy bộ test và đếm tỉ lệ phiên bản lỗi vẫn qua. Kỹ thuật này tên là kiểm thử đột biến. Nếu 40 trên 100 bản lỗi vẫn qua thì tỉ số khả dĩ nhiều nhất là $1/0{,}4=2{,}5$.
+**Bài 2.** "100% qua" chỉ cho biết phép thử đã qua, chưa cho biết $\alpha$ hay $\beta$. Với bộ test viết đúng thì $\beta$ gần 1, nên sức nặng nằm ở $\alpha = P(\text{qua} \mid \text{code sai})$. Đo $\alpha$ bằng cách tạo nhiều phiên bản code có lỗi cài sẵn (đổi dấu, lệch một chỉ số, bỏ một điều kiện), chạy bộ test và đếm tỉ lệ phiên bản lỗi vẫn qua. Kỹ thuật này tên là kiểm thử đột biến. Nếu 40 trên 100 bản lỗi vẫn qua thì tỉ số khả dĩ nhiều nhất là $1/0{,}4=2{,}5$.
 
 **Bài 3.** Sau phép thử một:
 

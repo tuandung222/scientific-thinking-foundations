@@ -6,9 +6,9 @@
     1. Mỗi mô hình phán đoán đúng 80%. Mười mô hình khác nhau cùng nói "chứng minh này đúng". Tỉ lệ cược tăng lên bao nhiêu lần?
     2. Khi hai mô hình ngôn ngữ cùng sai một câu trắc nghiệm, chúng chọn **cùng một** đáp án sai trong bao nhiêu phần trăm trường hợp?
 
-## Nguyên tắc: kiểm tra bằng thứ không phải ý kiến
+## Nguyên tắc kiểm tra
 
-Xếp từ mạnh đến yếu:
+Ưu tiên kiểm tra bằng thứ không phải ý kiến. Xếp từ mạnh đến yếu:
 
 1. **Máy kiểm chứng hình thức:** chứng minh trong Lean, trình biên dịch, bộ giải ràng buộc. Phải tự kiểm tra rằng **mệnh đề được phát biểu đúng ý**.
 2. **Thực nghiệm:** chạy code, thử số, đo lại, so với trường hợp đã biết đáp án.
@@ -18,9 +18,9 @@ Xếp từ mạnh đến yếu:
 6. **Ý kiến của một AI khác.**
 7. **Độ tự tin trong giọng văn.** Không có giá trị.
 
-Phần lớn người dùng kiểm tra ở mức 6 và 7. Mục tiêu của bài là chuyển lên mức 1 đến 4.
+Cách kiểm tra tiện tay nhất thường chỉ ở mức 6 và 7. Mục tiêu của bài là chuyển lên mức 1 đến 4.
 
-## Bẫy đồng thuận
+## Đồng thuận giữa các mô hình
 
 Mười ý kiến độc lập là bằng chứng rất mạnh. Mười ý kiến **cùng nguồn** thì không. Các mô hình ngôn ngữ học từ dữ liệu chồng lấn nhau. Một đánh giá trên hơn 350 mô hình thấy lỗi của chúng tương quan rõ rệt. Trên một bảng xếp hạng, khi cả hai mô hình cùng sai, chúng chọn cùng đáp án sai trong 60% trường hợp. Mô hình càng lớn và càng chính xác thì lỗi càng tương quan, kể cả khi khác kiến trúc và khác nhà cung cấp ([Kim và cộng sự, 2025](https://arxiv.org/abs/2506.07962)).
 
@@ -44,7 +44,7 @@ Mô hình đơn giản: có $k$ người phản biện, mỗi người đúng v�
 
 Trả lời câu dự đoán số 1: với mức dùng chung 60%, mười mô hình đồng thuận chỉ nhân tỉ lệ cược lên 4,4 lần, gần như bằng một mô hình. Có một chi tiết ngược trực giác trong bảng: từ 3 lên 10 mô hình, giá trị của sự nhất trí **giảm**. Lý do là khi có rất nhiều phiếu giống hệt nhau, cách giải thích "tất cả dùng chung một nguồn" trở nên hợp lý hơn.
 
-**Hệ quả:** thay vì thêm mô hình, hãy thêm **loại** kiểm tra. Một phép thử số cộng một ý kiến có giá trị hơn mười ý kiến.
+**Hệ quả:** thay vì thêm mô hình, hãy thêm **loại** kiểm tra. Một phép thử số cộng một ý kiến thường có giá trị hơn mười ý kiến cùng nguồn.
 
 ## Quy trình theo loại đầu ra
 
@@ -54,7 +54,7 @@ Trả lời câu dự đoán số 1: với mức dùng chung 60%, mười mô h�
 
 1. Tự viết tiêu chí chấp nhận trước khi xem code.
 2. Chạy trên một trường hợp nhỏ tính được bằng tay.
-3. **Cài lỗi:** cố ý sửa sai một dòng quan trọng. Nếu test vẫn qua, bộ test vô dụng.
+3. **Cài lỗi:** cố ý sửa sai một dòng quan trọng. Nếu test vẫn qua, bộ test không canh được dòng đó.
 4. Đọc những dòng xử lý ngoại lệ, giá trị thiếu và giá trị mặc định.
 
 **Chứng minh toán.**

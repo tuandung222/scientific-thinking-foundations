@@ -144,3 +144,46 @@ def test_doc_ma_tai_lieu():
     wrong = references.verdict("| Strong Inference |", "x", "Protein Kinase Inhibitors", [])
     assert not wrong[0] and "SAI BÀI" in wrong[1]
     assert "KHÔNG TỒN TẠI" in references.verdict("| x |", "x", None, [])[1]
+
+
+def test_ket_luan_sai_dau():
+    wrong = forking.winners_curse(0.2, 20, 200_000, rng())["wrong_sign"]
+    assert wrong == pytest.approx(0.053, abs=0.004)
+
+
+def test_hoi_dong_ai_tren_nhieu_seed():
+    votes = case("hs4_hoi_dong_ai.py")["phieu"]
+    agreed = wrong = 0
+    for seed in range(400):
+        truth, vote = votes(seed)
+        chosen = vote.all(1)
+        agreed += chosen.sum()
+        wrong += (~truth[chosen]).sum()
+    assert wrong / agreed == pytest.approx(0.09, abs=0.004)
+
+
+def test_lac_quan_do_chon_tren_tap_test():
+    r = rng()
+    for n, points in {200: 4.8, 1000: 2.2, 5000: 1.0}.items():
+        best = r.binomial(n, 0.8, (20_000, 15)).max(1).mean() / n
+        assert 100 * (best - 0.8) == pytest.approx(points, abs=0.06)
+
+
+def test_go_loi_mot_phia_tao_hieu_ung_gia():
+    r = rng()
+    n = 400_000
+    bug = (r.random(n) < 0.2) * r.choice([-3, 3], n)
+    seen, clean = r.normal(size=n) + bug, r.normal(size=n)
+    one_sided = np.where((seen < 0) & (bug != 0), clean, seen)
+    symmetric = np.where(bug != 0, clean, seen)
+    assert one_sided.mean() == pytest.approx(0.30, abs=0.01)
+    assert symmetric.mean() == pytest.approx(0, abs=0.01)
+    hard = r.normal(0, 10, (n, 2))
+    assert np.abs(hard[:, 0] - hard[:, 1]).mean() == pytest.approx(11.3, abs=0.1)
+
+
+def test_cong_cu_tra_cuu_bao_loi_khi_khong_doc_duoc_gi(tmp_path, capsys):
+    source = tmp_path / "danh-muc.bib"
+    source.write_text("@article{a, doi = {10.1000/xyz}}\n")
+    assert references.check(str(source)) != 0
+    assert "Không đọc được mục nào" in capsys.readouterr().out

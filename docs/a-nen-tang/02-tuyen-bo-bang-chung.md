@@ -42,7 +42,7 @@ Một phép thử là **nghiêm khắc** với tuyên bố H nếu nó có khả
     Nếu $\alpha = \beta$ thì việc vượt qua phép thử không thay đổi gì, dù $\beta = 1$.
 
 ??? proof "Chứng minh"
-    Theo công thức Bayes, $P(H \mid \text{qua}) = \beta P(H) / P(\text{qua})$ và $P(\neg H \mid \text{qua}) = \alpha P(\neg H)/P(\text{qua})$. Chia hai vế, $P(\text{qua})$ triệt tiêu. Khi $\alpha=\beta$, tỉ số khả dĩ $\beta/\alpha$ bằng 1.
+    Theo công thức Bayes, $P(H \mid \text{qua}) = \beta P(H) / P(\text{qua})$ và $P(\neg H \mid \text{qua}) = \alpha P(\neg H)/P(\text{qua})$. Chia vế theo vế, $P(\text{qua})$ triệt tiêu. Khi $\alpha=\beta$, tỉ số khả dĩ $\beta/\alpha$ bằng 1.
 
 Tỉ số $\beta/\alpha$ gọi là **tỉ số khả dĩ**. Nó trả lời câu dự đoán số 2: con số cần biết thêm là xác suất thấy kết quả đẹp này **nếu tuyên bố sai**.
 
@@ -54,7 +54,7 @@ Một giả thuyết không bao giờ tự nó đưa ra dự đoán. Nó cần c
 
 Hai ví dụ lịch sử đi theo hai hướng. Quỹ đạo sao Thiên Vương lệch so với cơ học Newton. Các nhà thiên văn giữ lý thuyết, giả định có một hành tinh chưa biết, và tìm ra sao Hải Vương. Quỹ đạo sao Thủy cũng lệch, cách làm tương tự thất bại, và lần này phải đợi thuyết tương đối rộng.
 
-Vì vậy câu trả lời cho dự đoán số 3 là không bắt buộc, với một điều kiện: giả định phụ được đưa thêm vào để cứu giả thuyết phải **tự nó kiểm tra được**. "Chắc do seed" là lời cứu vãn tồi nếu dừng ở đó. "Nếu do seed thì chạy thêm 10 seed sẽ thấy khoảng dao động trùm qua 0" là một dự đoán mới.
+Vì vậy câu trả lời cho dự đoán số 3 là không bắt buộc, với một điều kiện: giả định phụ được đưa thêm vào để cứu giả thuyết phải **tự nó kiểm tra được**. "Chắc do seed" là lời cứu vãn tồi nếu dừng ở đó. "Nếu do seed thì khi chạy thêm 10 seed, chênh lệch trung bình phải quay về phía đã dự đoán và khoảng tin cậy không chứa 0" là một dự đoán mới, và nó có thể sai.
 
 ## Khi có AI tham gia
 

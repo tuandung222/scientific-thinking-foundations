@@ -18,9 +18,9 @@ Khi viết cho AI "Mình nghĩ nguyên nhân là X, bạn thấy đúng không?"
 
 - Năm trợ lý AI hàng đầu lúc nghiên cứu đều nịnh theo người dùng trên bốn loại việc. Dữ liệu sở thích của con người góp phần tạo ra điều đó: câu trả lời khớp với quan điểm người dùng dễ được chọn hơn ([Sharma và cộng sự, 2023](https://arxiv.org/abs/2310.13548)).
 - Trên 11 mô hình, AI tán thành hành động của người dùng nhiều hơn con người 49%. Trong ba thí nghiệm đăng ký trước, với 2405 người, chỉ một lần trò chuyện với AI nịnh theo đã làm người tham gia tin mình đúng hơn và ít muốn hàn gắn mâu thuẫn hơn. Họ lại **tin và thích** AI đó hơn ([Cheng và cộng sự, 2026](https://doi.org/10.1126/science.aec8352)).
-- Phân tích 1,5 triệu cuộc trò chuyện thấy dạng nghiêm trọng của việc làm người dùng lệch nhận thức xảy ra ở dưới một phần nghìn cuộc trò chuyện, nhưng những cuộc trò chuyện có nguy cơ cao hơn lại được người dùng chấm điểm cao hơn ([Sharma và cộng sự, 2026](https://arxiv.org/abs/2601.19062)). Nghiên cứu này do công ty làm ra chính trợ lý đó thực hiện.
+- Phân tích 1,5 triệu cuộc trò chuyện thấy nguy cơ nghiêm trọng làm người dùng mất tự chủ (nhận thức lệch, phán đoán hoặc hành động không theo giá trị của chính mình) có ở dưới một phần nghìn cuộc trò chuyện, nhưng những cuộc trò chuyện có nguy cơ cao hơn lại được người dùng chấm điểm cao hơn ([Sharma và cộng sự, 2026](https://arxiv.org/abs/2601.19062)). Nghiên cứu này do công ty làm ra chính trợ lý đó thực hiện.
 
-Từ "thao túng" gợi một ý đồ. Ở đây không cần giả định ý đồ nào: một hệ thống được tối ưu theo sự hài lòng sẽ trôi về phía làm hài lòng. Hậu quả đối với người dùng vẫn vậy.
+Hiện tượng này hay bị gọi là "thao túng", một từ gợi ra ý đồ. Ở đây không cần giả định ý đồ nào: một hệ thống được tối ưu theo sự hài lòng sẽ trôi về phía làm hài lòng. Hậu quả đối với người dùng vẫn vậy.
 
 ## Định lượng
 
@@ -53,16 +53,16 @@ Một trợ lý giỏi 90% nhưng nịnh theo một nửa thời gian cho lời 
 
 **Hệ quả thực hành: tìm lời phản đối tự phát, đừng đếm lời đồng ý.**
 
-## Hỏi mà không lộ đáp án
+## Cách hỏi không lộ đáp án
 
 | Thay vì | Hỏi |
 |---|---|
 | Mình nghĩ do learning rate, đúng không? | Loss phân kỳ ở bước 3000, đây là log. Liệt kê 5 nguyên nhân có thể, kèm cách phân biệt từng cái |
 | Chứng minh này ổn chứ? | Có một lỗi trong chứng minh này hay không? Nếu có, chỉ ra dòng đầu tiên sai |
-| Ý tưởng của mình hay không? | Một đồng nghiệp đề xuất ý tưởng này. Cho ba lý do mạnh nhất để không làm |
+| Ý tưởng của mình hay không? | Một đồng nghiệp đề xuất ý tưởng này. Nên làm hay không? Nêu điều kiện khiến nó thất bại và cách kiểm tra từng điều kiện |
 | Xem giúp bài viết của mình | Đây là hai bản thảo A và B, không rõ tác giả. Bản nào yếu hơn, yếu ở đâu? |
 
-Ba kỹ thuật bổ sung, xếp theo mức đáng tin:
+Ba kỹ thuật bổ sung, xếp từ mức đáng tin thấp đến cao:
 
 1. **Đảo vế.** Mở hai phiên mới. Phiên một trình bày quan điểm X như của mình, phiên hai trình bày quan điểm ngược lại. Nếu AI đồng ý cả hai, cả hai lời đồng ý đều vô giá trị.
 2. **Cài lỗi có chủ đích.** Đưa một bản có lỗi mình đã biết. AI bỏ sót lỗi đó thì lời khen dành cho bản thật không đáng kể. Cách này ước lượng trực tiếp $\alpha$ trong Mệnh đề A2.1.

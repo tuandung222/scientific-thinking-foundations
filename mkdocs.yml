@@ -1,0 +1,109 @@
+site_name: Scientific Thinking Foundations
+site_description: Giáo trình tiếng Việt về tư duy nghiên cứu khoa học khi làm việc cùng AI, có mô phỏng kiểm chứng, bài tập và hồ sơ phản biện.
+site_url: https://tuandung222.github.io/scientific-thinking-foundations/
+repo_url: https://github.com/tuandung222/scientific-thinking-foundations
+repo_name: scientific-thinking-foundations
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Chế độ sáng
+  icon:
+    repo: fontawesome/brands/github
+
+validation:
+  links:
+    anchors: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Trang chủ: index.md
+  - Cách học: cach-hoc.md
+  - "A. Nền tảng":
+      - "A1. Học tư duy khoa học khi có AI": a-nen-tang/01-hoc-lai-tu-duy.md
+      - "A2. Tuyên bố, bằng chứng, phép thử": a-nen-tang/02-tuyen-bo-bang-chung.md
+      - "A3. Xác suất, cập nhật, hiệu chuẩn": a-nen-tang/03-cap-nhat-hieu-chuan.md
+  - "B. Tự chủ nhận thức":
+      - "B1. Ảo giác hiểu biết": b-tu-chu/01-ao-giac-hieu-biet.md
+      - "B2. Nịnh theo và lời đồng ý": b-tu-chu/02-ninh-theo.md
+      - "B3. Thuyết phục, chọn lọc, đóng khung": b-tu-chu/03-thuyet-phuc.md
+      - "B4. Ỷ lại và mai một kỹ năng": b-tu-chu/04-y-lai.md
+  - "C. Thiết kế nghiên cứu":
+      - "C1. Chọn vấn đề và đặt câu hỏi": c-thiet-ke/01-chon-van-de.md
+      - "C2. Đọc tài liệu, kiểm tra trích dẫn": c-thiet-ke/02-doc-tai-lieu.md
+      - "C3. Giả thuyết cạnh tranh": c-thiet-ke/03-gia-thuyet-canh-tranh.md
+      - "C4. Quan hệ nhân quả": c-thiet-ke/04-nhan-qua.md
+      - "C5. Lực thống kê và lối rẽ phân tích": c-thiet-ke/05-luc-thong-ke.md
+  - "D. Thực thi và kiểm chứng":
+      - "D1. Sổ tay và khả năng tái lập": d-kiem-chung/01-so-tay-tai-lap.md
+      - "D2. Đánh giá mô hình, rò rỉ dữ liệu": d-kiem-chung/02-danh-gia-mo-hinh.md
+      - "D3. Kết quả bất ngờ và âm tính": d-kiem-chung/03-ket-qua-bat-ngo.md
+      - "D4. Viết và phản biện": d-kiem-chung/04-viet-phan-bien.md
+  - "E. Cùng AI":
+      - "E1. Phân công giữa người và AI": e-cung-ai/01-phan-cong.md
+      - "E2. Kiểm chứng đầu ra của AI": e-cung-ai/02-kiem-chung-dau-ra.md
+      - "E3. Quy trình cá nhân": e-cung-ai/03-quy-trinh-ca-nhan.md
+      - "E4. Giám sát hệ thống giỏi hơn": e-cung-ai/04-giam-sat.md
+  - Thực hành:
+      - thuc-hanh/index.md
+      - Biểu mẫu: thuc-hanh/bieu-mau.md
+      - Lộ trình 12 tuần: thuc-hanh/lo-trinh.md
+  - Lời giải:
+      - loi-giai/index.md
+      - Phần A: loi-giai/a.md
+      - Phần B: loi-giai/b.md
+      - Phần C: loi-giai/c.md
+      - Phần D: loi-giai/d.md
+      - Phần E: loi-giai/e.md
+      - Năm hồ sơ: loi-giai/ho-so.md
+  - Phụ lục:
+      - Thuật ngữ: phu-luc/thuat-ngu.md
+      - Tài liệu tham khảo: phu-luc/tai-lieu.md
